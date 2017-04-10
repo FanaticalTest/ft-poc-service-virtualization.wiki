@@ -32,7 +32,7 @@ None yet if we consider SV main features.
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | CA     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
-| HP SV     | http://www8.hp.com/us/en/software-solutions/service-virtualization/ |  |
+| HP SV     | http://www8.hp.com/us/en/software-solutions/service-virtualization/ | [Designer CE](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/HP-Service-Serialization) |
 | Tricentis     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
 | ParaSoft| https://www.parasoft.com/solution/continuous-testing/ | |
 | SmartBear| https://smartbear.com/product/ready-api/servicev/overview/ | |
