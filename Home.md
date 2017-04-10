@@ -14,7 +14,7 @@ SV = Service Virtualization
 ## Mocking (Open source)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
-| Mockito (java only    | http://site.mockito.org/ |  
+| Mockito (java only)    | http://site.mockito.org/ |  
 
 ## List of SV (Commercial)
 | Name        | Download link           | Comments  |
