@@ -14,7 +14,7 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 
 
 ## List of SV (Open source)
-None yet if we consider SV main feature.
+None yet if we consider SV main features.
 
 
 ## List of Mocks (Open source)
