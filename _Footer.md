@@ -1,1 +1,1 @@
-[Twitter](https://twitter.com/fanaticaltest)
+[Twitter](https://twitter.com/fanaticaltest) | [Itecor](http://www.itecor.com)
