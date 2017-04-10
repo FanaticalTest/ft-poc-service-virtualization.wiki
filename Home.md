@@ -11,6 +11,10 @@ SV = Service Virtualization
 | Hoverfly    | https://hoverfly.io/ |  |
 | Wiremock    | http://wiremock.org/ |  |
 
+## Mocking (Open source)
+| Name        | Download link           | Comments  |
+|:-------------:| -------------| ----- |
+| Mockito (java only    | http://site.mockito.org/ |  
 
 ## List of SV (Commercial)
 | Name        | Download link           | Comments  |
