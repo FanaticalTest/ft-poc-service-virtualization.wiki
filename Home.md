@@ -20,3 +20,6 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | Telerik | http://www.telerik.com/products/mocking.aspx | |
+
+## References
+* http://www.ontestautomation.com/service-virtualization-open-source-or-commercial-tooling/
