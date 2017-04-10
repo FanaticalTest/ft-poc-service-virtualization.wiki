@@ -32,6 +32,7 @@ None yet if we consider SV main features.
 | Tricentis     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
 | ParaSoft| https://www.parasoft.com/solution/continuous-testing/ | |
 | SmartBear| https://smartbear.com/product/ready-api/servicev/overview/ | |
+| Traffic Parrot| http://trafficparrot.com/ | |
 
 ## List of Mocks (Commercial)
 | Name        | Download link           | Comments  |
