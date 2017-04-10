@@ -7,7 +7,7 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 | Hoverfly    | https://hoverfly.io/ |  |
 
 
-## List of Service Virtualization (Corporate)
+## List of Service Virtualization (Commercial)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | CA     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
