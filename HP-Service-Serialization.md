@@ -20,4 +20,6 @@ This GET Rest Api provide a list of books
 
 ### Add books
 Original : http//../api/insertBook.php?title=toto&author=tutu&edition=Sun%20Edition <br>
-This GET Rest Api add a book with the content define in the param. You create a new Virtual service as the step above. Then put the 2 service in Learning mode. And alternate the call (list, add, list, add etc...) then switch to simulate and redo the same pattern
+This GET Rest Api add a book with the content define in the param. You create a new Virtual service as the step above. Then put the 2 services in Learning mode. <br>
+Before starting reset the db using http//../api/createTable.php (this will not simulated), and start to alternate the call (list, add, list, add etc...) then switch to simulate and redo the same pattern. You will see the system is redoing the same outputs. <br>
+Now lets trick the system. Now call only listBooks.php, you will notice he will loops as per the pattern even we don't use insertBook.php! 
