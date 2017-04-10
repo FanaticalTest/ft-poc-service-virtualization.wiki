@@ -7,16 +7,21 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 * Stub = "A minimal implementation of an interface that normally returns hardcoded data that is tightly coupled to the test suite." [(ref1)](#ref1)
 * Mock = "A programmable interface observer, that verifies outputs against expectations defined by the test." [(ref1)](#ref1)
 
+## Main feature to consider SV
+- Multi protocol (not only HTTP).
+- Record record real transaction to re-play them for testing purpose.
+- Learn and cache responses.
+
 
 ## List of SV (Open source)
-| Name        | Download link           | Comments  |
-|:-------------:| -------------| ----- |
-| Hoverfly    | https://hoverfly.io/ |  |
-| Wiremock    | http://wiremock.org/ |  |
+None yet if we consider SV main feature.
+
 
 ## Mocking (Open source)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
+| Hoverfly    | https://hoverfly.io/ |  |
+| Wiremock    | http://wiremock.org/ |  |
 | Mockito (java only)    | http://site.mockito.org/ |  
 
 ## List of SV (Commercial)
