@@ -29,3 +29,4 @@ SV = Service Virtualization
 ## References
 * Open source vs Commercial : http://www.ontestautomation.com/service-virtualization-open-source-or-commercial-tooling/
 * SV, Mocking, Stubbing : https://www.infoq.com/articles/stubbing-mocking-service-virtualization-differences
+* Book HP SV : https://github.com/FanaticalTest/ft-poc-service-virtualization/blob/master/hp/book/4aa6-8645enw.pdf
