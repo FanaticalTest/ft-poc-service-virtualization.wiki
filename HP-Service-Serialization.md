@@ -3,10 +3,11 @@
 * SQL 2012 Express SP1
 
 ## RestApi
+Using the API from ft-demo-website project.
 
 ### Read list of books
-Original : http://demo-website.xxxxxxxxxx.xxx/api/listBooks.php <br>
-This Rest Api provide a list of books
+Original : http://../api/listBooks.php <br>
+This GET Rest Api provide a list of books
 * We need to configure HPE Sv to learn the service:
   * "Add a new virtual service..."
   * Select "I don't have a service description" & click "Next"
@@ -16,3 +17,7 @@ This Rest Api provide a list of books
 * Start to learn by selecting "Learn" and create a call using the "Virtual Service" not the "Real service"
 * System is learning thanks to this unique call. You will see that you have been redirected to the real service. When it the system is learning it capture the call redirect it and play as proxy and record the answer.
 * Switch to "Simulate" now & do again the call using again "Virtual Service" uri. As you can see you are not redirected and it is providing the same content. Now the service is kind of cached.
+
+### Add books
+Original : http//../api/insertBook.php?title=toto&author=tutu&edition=Sun%20Edition <br>
+This GET Rest Api add a book with the content define in the param. You create a new Virtual service as the step above. Then put the 2 service in Learning mode. And alternate the call (list, add, list, add etc...) then switch to simulate and redo the same pattern
