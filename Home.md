@@ -17,7 +17,7 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 None yet if we consider SV main feature.
 
 
-## Mocking (Open source)
+## List of Mocks (Open source)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | Hoverfly    | https://hoverfly.io/ |  |
@@ -33,7 +33,7 @@ None yet if we consider SV main feature.
 | ParaSoft| https://www.parasoft.com/solution/continuous-testing/ | |
 | SmartBear| https://smartbear.com/product/ready-api/servicev/overview/ | |
 
-## Mocking system to consider (Commercial)
+## List of Mocks (Commercial)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | Telerik | http://www.telerik.com/products/mocking.aspx | |
