@@ -14,6 +14,9 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 | HP Service Virtulalisation     | http://www8.hp.com/us/en/software-solutions/service-virtualization/ |  |
 | Tricentis     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
 | ParaSoft| https://www.parasoft.com/solution/continuous-testing/ | |
-| Smart Bear and SoapUI ??| | |
-| Telerik ??| | |
-| Other ??| | |
+| SmartBear| https://smartbear.com/product/ready-api/servicev/overview/ | |
+
+## Mocking system to consider (Commercial)
+| Name        | Download link           | Comments  |
+|:-------------:| -------------| ----- |
+| Telerik | http://www.telerik.com/products/mocking.aspx | More mocking then Service Virtualization |
