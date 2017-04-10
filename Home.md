@@ -5,7 +5,7 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | CA     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
-| HP Service Virtulalisation     |  |  |
+| HP Service Virtulalisation     | http://www8.hp.com/us/en/software-solutions/service-virtualization/ |  |
 | Tricentis     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
 | Para Soft ??| | |
 | Smart Bear and SoapUI ??| | |
