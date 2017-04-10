@@ -26,9 +26,7 @@ None yet if we consider SV main features.
 | Mockey | https://github.com/clafonta/Mockey | |
 | Mirage |https://github.com/InternationalAirlinesGroup/mirage||
 | Wilma |https://github.com/epam/Wilma|Dockerized solution|
-
-
-
+| Nagual |https://github.com/emanuil/nagual||
 
 ## List of SV (Commercial)
 | Name        | Download link           | Comments  |
