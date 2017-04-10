@@ -19,4 +19,4 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 ## Mocking system to consider (Commercial)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
-| Telerik | http://www.telerik.com/products/mocking.aspx | More mocking then Service Virtualization |
+| Telerik | http://www.telerik.com/products/mocking.aspx | |
