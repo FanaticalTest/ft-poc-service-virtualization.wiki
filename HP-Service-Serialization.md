@@ -9,7 +9,7 @@ Using the API from ft-demo-website project => [API](https://github.com/Fanatical
 Original : http://../api/listBooks.php <br>
 This GET Rest Api provide a list of books
 * We need to configure HPE Sv to learn the service:
-  * "Add a new virtual service..."
+  * `Add a new virtual service...`
   * Select "I don't have a service description" & click "Next"
   * Select "REST" & click "Next"
   * Select agent "HTTP Gateway" because we want to simulate the end point.
