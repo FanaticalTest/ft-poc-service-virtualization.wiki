@@ -5,6 +5,7 @@ This POC (Proof of concept) tend to analyse different service virtualization ava
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | Hoverfly    | https://hoverfly.io/ |  |
+| Wiremock    | http://wiremock.org/ |  |
 
 
 ## List of Service Virtualization (Commercial)
