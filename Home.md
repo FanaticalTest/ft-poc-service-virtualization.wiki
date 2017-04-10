@@ -2,8 +2,11 @@
 This POC (Proof of concept) tend to analyse different service virtualization available on the market.
 
 ## Glossary
-POC = Proof of concept
-SV = Service Virtualization
+* POC = Proof of concept
+* SV = Service Virtualization - "A test double often provided as a Software-as-a-Service (SaaS), is always called remotely, and is never working in-process directly with methods or functions. A virtual service is often created by recording traffic using one of the service virtualization platforms instead of building the interaction pattern from scratch based on interface or API documentation." (ref1)
+* Stub = "A minimal implementation of an interface that normally returns hardcoded data that is tightly coupled to the test suite." (ref1)
+* Mock = "A programmable interface observer, that verifies outputs against expectations defined by the test." (ref1)
+
 
 ## List of SV (Open source)
 | Name        | Download link           | Comments  |
@@ -32,5 +35,5 @@ SV = Service Virtualization
 
 ## References
 * Open source vs Commercial : http://www.ontestautomation.com/service-virtualization-open-source-or-commercial-tooling/
-* SV, Mocking, Stubbing : https://www.infoq.com/articles/stubbing-mocking-service-virtualization-differences
+* SV, Mocking, Stubbing (ref1) : https://www.infoq.com/articles/stubbing-mocking-service-virtualization-differences
 * Book HP SV : https://github.com/FanaticalTest/ft-poc-service-virtualization/blob/master/hp/book/4aa6-8645enw.pdf
