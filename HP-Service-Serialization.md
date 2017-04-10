@@ -9,3 +9,10 @@ Original : http://demo-website.xxxxxxxxxx.xxx/api/listBooks.php
 This Rest Api provide a list of books
 * We need to configure HPE Sv to learn the service:
   * "Add a new virtual service..."
+  * Select "I don't have a service description" & click "Next"
+  * Select "REST" & click "Next"
+  * Select agent "HTTP Gateway" because we want to simulate the end point.
+  * Add in "Real Service" > "Endpoints" the original rest api as specified above  & click "Next"
+* Start to learn by selecting "Learn" and create a call using the "Virtual Service" not the "Real service"
+* System is learning thanks to this unique call. You will see that you have been redirected to the real service. When it the system is learning it capture the call redirect it and play as proxy and record the answer.
+* Switch to "Simulate" now & do again the call using again "Virtual Service" uri. As you can see you are not redirected and it is providing the same content. Now the service is kind of cached.
