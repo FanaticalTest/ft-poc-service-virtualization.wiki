@@ -26,6 +26,11 @@ This GET Rest Api adds a book with the content defined in the param. You create 
 Before starting, reset the db using `http//../api/createTable.php` (this will not simulated), and start to alternate the call (list, add, list, add etc...) then switch to `Simulate` and redo the same pattern. You will see the system is redoing the same outputs. <br>
 Now lets trick the system. Call only `listBooks.php`, you will notice he will loop as per the pattern even we don't use `insertBook.php`! 
 
+## Beyond the simple stub
+After recording you can more data scenarios. You have 2 options that could be used even together: 
+* Script (C# or Javascript) to add business logic.
+* Data driven managed with an Excel file and you define all the possible request and response required for your test.
+
 ## Conclusion
 **It works perfect if you are doing automated test but if you are doing manual explanatory tests it will be wired.**
-If you need to put more business logic it is still possible. For each service virtualized, you can add scripts  with business logic. In the current tested version you can use C# or javascript. But how far you want to replicate the business logic? This could be complicated if you need a perfect replication, that means you will have 2 technologies to maintain with the same business logic. **You should think how complicated is to replicate your service with test data against virtualized it!**
+If you need to put more business logic it is still possible. For each service virtualized, you can add scripts  with business logic. But how far you want to replicate the business logic? This could be complicated if you need a perfect replication, that means you will have 2 technologies to maintain with the same business logic. **You should think how complicated is to replicate your service with test data against virtualized it!**
