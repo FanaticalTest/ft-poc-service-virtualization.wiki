@@ -3,7 +3,7 @@
 * SQL 2012 Express SP1
 
 ## RestApi
-We are using the API from ft-demo-website project => [API](https://github.com/FanaticalTest/ft-demo-website/tree/master/src/api), we will explore HPE SV. We will virtualize 2 methods from the API:
+We will use the API from ft-demo-website project => [API](https://github.com/FanaticalTest/ft-demo-website/tree/master/src/api). We will explore HPE SV and We will virtualize 2 methods from the API:
 * Read list of books
 * Add a book
 
