@@ -24,7 +24,7 @@ This GET Rest Api provides a list of books
 Original : `http//../api/insertBook.php?title=toto&author=tutu&edition=Sun%20Edition` <br>
 This GET Rest Api adds a book with the content defined in the param. You create a new Virtual service as the step above. Then put the 2 services in Learning mode. <br>
 Before starting, reset the db using `http//../api/createTable.php` (this will not simulated), and start to alternate the call (list, add, list, add etc...) then switch to `Simulate` and redo the same pattern. You will see the system is redoing the same outputs. <br>
-Now lets trick the system. Call only `listBooks.php`, you will notice he will loop as per the pattern even we don't use `insertBook.php`! 
+Now lets trick the system. Call only `listBooks.php`, you will notice he will loop as per the pattern even we don't use `insertBook.php`! We you could face some issue for complex Business Process. Here I guess you need to add some script to make the answers more intelligent.
 
 ## Beyond a simple stub
 After recording you can more data scenarios. You have 2 options that could be used even together: 
