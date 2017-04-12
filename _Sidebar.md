@@ -3,4 +3,4 @@
 * [Hoverfly](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/Hoverfly)
 
 Demo
-* [Hoverfly demo](https://github.com/FanaticalTest/ft-poc-service-virtualization/tree/master/hoverfly)
+* [Hoverfly](https://github.com/FanaticalTest/ft-poc-service-virtualization/tree/master/hoverfly)
