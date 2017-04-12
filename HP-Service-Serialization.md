@@ -3,29 +3,29 @@
 * SQL 2012 Express SP1
 
 ## RestApi
-Using the API from ft-demo-website project => [API](https://github.com/FanaticalTest/ft-demo-website/tree/master/src/api), we will explore HPE SV. We will virtualize 2 method from the API:
+We are using the API from ft-demo-website project => [API](https://github.com/FanaticalTest/ft-demo-website/tree/master/src/api), we will explore HPE SV. We will virtualize 2 methods from the API:
 * Read list of books
 * Add a book
 
 ### Read list of books
 Original : `http://../api/listBooks.php` <br>
-This GET Rest Api provide a list of books
+This GET Rest Api provides a list of books
 * We need to configure HPE Sv to learn the service:
-  * `Add a new virtual service...`
+  * Go to `Add a new virtual service...`
   * Select `I don't have a service description` & click `Next`
   * Select `REST` & click `Next`
-  * Select agent `HTTP Gateway` because we want to simulate the end point.
+  * Select agent `HTTP Gateway` because we want to simulate the endpoint.
   * Add in `Real Service` > `Endpoints` the original rest api as specified above  & click `Next`
 * Start to learn by selecting `Learn` and create a call using the `Virtual Service` not the `Real service`
-* System is learning thanks to this unique call. You will see that you have been redirected to the real service. When it the system is learning it captures the call redirect it and plays as proxy and records the answer.
-* Switch to `Simulate` now & do again the call using again `Virtual Service` uri. As you can see you are not redirected and it is providing the same content. Now the service is kind of cached.
+* System is learning thanks to this unique call. You will see that you have been redirected to the real service. When it the system is learning it captures the call, redirects it, plays as proxy and records the answer.
+* Switch to `Simulate` now & do again the call using again `Virtual Service` url. As you can see, you are not redirected and it is providing the same content. Now the service is kind of cached. We can say this service is stubbed as per this [definition](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki#glossary).
 
 ### Add books
 Original : `http//../api/insertBook.php?title=toto&author=tutu&edition=Sun%20Edition` <br>
-This GET Rest Api adds a book with the content define in the param. You create a new Virtual service as the step above. Then put the 2 services in Learning mode. <br>
+This GET Rest Api adds a book with the content defined in the param. You create a new Virtual service as the step above. Then put the 2 services in Learning mode. <br>
 Before starting, reset the db using `http//../api/createTable.php` (this will not simulated), and start to alternate the call (list, add, list, add etc...) then switch to `Simulate` and redo the same pattern. You will see the system is redoing the same outputs. <br>
-Now lets trick the system. Now call only `listBooks.php`, you will notice he will loops as per the pattern even we don't use `insertBook.php`! 
+Now lets trick the system. Call only `listBooks.php`, you will notice he will loop as per the pattern even we don't use `insertBook.php`! 
 
 ## Conclusion
 **It works perfect if you are doing automated test but if you are doing manual explanatory tests it will be wired.**
-If you need to put more business logic it is still possible. For each service virtualized, you can add script  with business logic. In the current tested version you can use C# or javascript. But how far you want to replicate the business logic? This could be complicated if you need a perfect replication, that means you will have 2 technologies to maintain with the same business logic. **You should think how complicated is to replicate your service with test data against virtualized it!**
+If you need to put more business logic it is still possible. For each service virtualized, you can add scripts  with business logic. In the current tested version you can use C# or javascript. But how far you want to replicate the business logic? This could be complicated if you need a perfect replication, that means you will have 2 technologies to maintain with the same business logic. **You should think how complicated is to replicate your service with test data against virtualized it!**
