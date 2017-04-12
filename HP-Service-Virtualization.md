@@ -31,6 +31,9 @@ After recording you can more data scenarios. You have 2 options that could be us
 * Script (C# or Javascript) to add business logic.
 * Data driven set managed with an Excel file and you define all the possible request and response required for your test.
 
+## Data test strategy
+If you are stuck with some poor data or it is hard to use test data. It could be a good tool to put in place a new data test. You create all the set of data you want to have in request and answers and you will have fairly quick your data test set. This should be consider when you are doing your test strategy.
+
 ## Conclusion
 **It works perfect if you are doing automated test but if you are doing manual explanatory tests it will be wired.**
 If you need to put more business logic it is still possible. For each service virtualized, you can add scripts  with business logic. But how far you want to replicate the business logic? This could be complicated if you need a perfect replication, that means you will have 2 technologies to maintain with the same business logic. **You should think how complicated is to replicate your service with test data against virtualized it!**
