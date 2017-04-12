@@ -20,7 +20,7 @@ None yet if we consider SV main features.
 ## List of Mocks (Open source)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
-| Hoverfly    | https://hoverfly.io/ | [How to](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/Hoverfly) [Demo](https://github.com/FanaticalTest/ft-poc-service-virtualization/tree/master/hoverfly) |
+| Hoverfly    | https://hoverfly.io/ | [How to](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/Hoverfly) |
 | Wiremock    | http://wiremock.org/ |  |
 | Mockito (java only)    | http://site.mockito.org/ |  
 | Mockey | https://github.com/clafonta/Mockey | |
