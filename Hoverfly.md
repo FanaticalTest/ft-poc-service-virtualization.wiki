@@ -11,7 +11,8 @@ There 3 ways of using Hoverfly:
 ## Demo
 For the demo we took the first way of doing, just stubbing. You can see the [demo](https://github.com/FanaticalTest/ft-poc-service-virtualization/tree/master/hoverfly). We are mainly 2 simples configurations:
 1. We record a api call. We have created a bash script that generate the json file you will need to reuse for replay purpose.
-2. We replay the api call. We have created a seperate bash script that start locally a replay api call. It will use the json of the first step.<br>
+2. We replay the api call. We have created a seperate bash script that start locally a replay api call. It will use the json of the first step.
+
 That's it!
 
  
