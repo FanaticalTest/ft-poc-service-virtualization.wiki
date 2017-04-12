@@ -3,7 +3,9 @@
 * SQL 2012 Express SP1
 
 ## RestApi
-Using the API from ft-demo-website project => [API](https://github.com/FanaticalTest/ft-demo-website/tree/master/src/api)
+Using the API from ft-demo-website project => [API](https://github.com/FanaticalTest/ft-demo-website/tree/master/src/api), we will explore HPE SV. We will virtualize 2 method from the API:
+* Read list of books
+* Add a book
 
 ### Read list of books
 Original : `http://../api/listBooks.php` <br>
@@ -22,5 +24,8 @@ This GET Rest Api provide a list of books
 Original : `http//../api/insertBook.php?title=toto&author=tutu&edition=Sun%20Edition` <br>
 This GET Rest Api adds a book with the content define in the param. You create a new Virtual service as the step above. Then put the 2 services in Learning mode. <br>
 Before starting, reset the db using `http//../api/createTable.php` (this will not simulated), and start to alternate the call (list, add, list, add etc...) then switch to `Simulate` and redo the same pattern. You will see the system is redoing the same outputs. <br>
-Now lets trick the system. Now call only `listBooks.php`, you will notice he will loops as per the pattern even we don't use `insertBook.php`! <br><br>
+Now lets trick the system. Now call only `listBooks.php`, you will notice he will loops as per the pattern even we don't use `insertBook.php`! 
+
+## Conclusion
 **It works perfect if you are doing automated test but if you are doing manual explanatory tests it will be wired.**
+If you need to put more business logic it is still possible. For each service virtualized, you can add script  with business logic. In the current tested version you can use C# or javascript. But how far you want to replicate the business logic? This could be complicated if you need a perfect replication, that means you will have 2 technologies to maintain with the same business logic. **You should think how complicated is to replicate your service with test data against virtualized it!**
