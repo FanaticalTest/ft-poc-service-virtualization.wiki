@@ -18,7 +18,8 @@ That's it!
 
 ## Docker
 Now when you have your json for replay you can create a docker for stubbing. Just one single command line:
-```docker run -d -p 8888:8888 -p 8500:8500 spectolabs/hoverfly:latest -import ${HOVERFLY_JSON_URL}```
+`docker run -d -p 8888:8888 -p 8500:8500 spectolabs/hoverfly:latest -import ${HOVERFLY_JSON_URL}`
+
 
 
 ## References
