@@ -20,7 +20,7 @@ None yet if we consider SV main features.
 ## List of Mocks (Open source)
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
-| Hoverfly    | https://hoverfly.io/ | [How to](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/Hoverfly) |
+| Hoverfly    | https://hoverfly.io/ | [Learn more](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/Hoverfly) |
 | Wiremock    | http://wiremock.org/ |  |
 | Mockito (java only)    | http://site.mockito.org/ |  
 | Mockey | https://github.com/clafonta/Mockey | |
@@ -32,7 +32,7 @@ None yet if we consider SV main features.
 | Name        | Download link           | Comments  |
 |:-------------:| -------------| ----- |
 | CA     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
-| HP SV     | http://www8.hp.com/us/en/software-solutions/service-virtualization/ | [Designer CE](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/HP-Service-Serialization) |
+| HP SV     | http://www8.hp.com/us/en/software-solutions/service-virtualization/ | [Learn more](https://github.com/FanaticalTest/ft-poc-service-virtualization/wiki/HP-Service-Serialization) |
 | Tricentis     | https://www.ca.com/us/products/ca-service-virtualization.html |  |
 | ParaSoft| https://www.parasoft.com/solution/continuous-testing/ | |
 | SmartBear| https://smartbear.com/product/ready-api/servicev/overview/ | |
